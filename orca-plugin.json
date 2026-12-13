@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "id": "biel-orca-themes",
+  "name": "BIEL VI 2.0 for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "BERN (伯恩光学) VI 2.0 Orca themes: a cream-paper light and a graphite-canvas dark, built on official brand green #00A251 with the green-only-as-signal discipline. Data-only: no code, no permissions.",
+  "license": "MIT",
+  "repository": "https://github.com/jonjlhuang-blip/biel-orca-themes",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "biel-vi2-light",
+        "title": "BIEL · 伯恩 VI 2.0（浅）",
+        "path": "themes/biel-vi2-light.json"
+      },
+      {
+        "id": "biel-vi2-dark",
+        "title": "BIEL · 伯恩 VI 2.0（深）",
+        "path": "themes/biel-vi2-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "biel-vi2-light",
+        "title": "BIEL VI 2.0 浅 · 终端",
+        "path": "terminal/biel-vi2-light.json"
+      },
+      {
+        "id": "biel-vi2-dark",
+        "title": "BIEL VI 2.0 深 · 终端",
+        "path": "terminal/biel-vi2-dark.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
