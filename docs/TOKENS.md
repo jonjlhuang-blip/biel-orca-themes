@@ -175,18 +175,18 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 
 - 文件：`themes/biel-vi2-dark.json`, `terminal/biel-vi2-dark.json`
 - `base`: **dark**
-- `--background`: `#121412`
+- `--background`: `#181A18`
 
 ### Core
 
 | Token | 色值 |
 |---|---|
-| `--background` | `#121412` |
-| `--editor-surface` | `#151816` |
-| `--foreground` | `#E8EAE6` |
-| `--card` | `#1A1D1B` |
+| `--background` | `#181A18` |
+| `--editor-surface` | `#181A18` |
+| `--foreground` | `#D7D9D4` |
+| `--card` | `#20231F` |
 | `--card-foreground` | `#E8EAE6` |
-| `--popover` | `#1B1E1C` |
+| `--popover` | `#212420` |
 | `--popover-foreground` | `#E8EAE6` |
 | `--primary` | `#00A251` |
 | `--primary-foreground` | `#0B2417` |
@@ -199,9 +199,9 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 | `--border` | `#2A2E2A` |
 | `--floating-border` | `#3A3F3A` |
 | `--menu-separator` | `#22261F` |
-| `--input` | `#1A1D1B` |
+| `--input` | `#20231F` |
 | `--ring` | `#44C069` |
-| `--text-link` | `#6BE0A0` |
+| `--text-link` | `#5CCE90` |
 | `--theme-accent-foreground` | `#0B2417` |
 | `--editor-selection` | `#26402F` |
 
@@ -209,7 +209,7 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 
 | Token | 色值 |
 |---|---|
-| `--sidebar` | `#0F100F` |
+| `--sidebar` | `#141614` |
 | `--sidebar-foreground` | `#C9CCC7` |
 | `--sidebar-primary` | `#00A251` |
 | `--sidebar-primary-foreground` | `#0B2417` |
@@ -222,7 +222,7 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 
 | Token | 色值 |
 |---|---|
-| `--worktree-sidebar` | `#0F100F` |
+| `--worktree-sidebar` | `#141614` |
 | `--worktree-sidebar-foreground` | `#C9CCC7` |
 | `--worktree-sidebar-accent` | `#21402F` |
 | `--worktree-sidebar-accent-foreground` | `#EAF3EC` |
@@ -236,8 +236,8 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 
 | Token | 色值 |
 |---|---|
-| `--tab-bar` | `#0E100E` |
-| `--tab-active` | `#1A1D1B` |
+| `--tab-bar` | `#141614` |
+| `--tab-active` | `#20231F` |
 | `--tab-active-foreground` | `#E8EAE6` |
 
 ### Chat
@@ -245,12 +245,12 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 | Token | 色值 |
 |---|---|
 | `--chat-user-message` | `#1C2620` |
-| `--chat-bold-foreground` | `#F2F5F1` |
+| `--chat-bold-foreground` | `#E2E4DF` |
 | `--chat-muted-foreground` | `#8C8C90` |
 | `--chat-inline-code` | `#182620` |
-| `--chat-inline-code-foreground` | `#7AD78A` |
+| `--chat-inline-code-foreground` | `#6DC97D` |
 | `--chat-inline-code-border` | `#2A3A30` |
-| `--chat-code-block` | `#171B18` |
+| `--chat-code-block` | `#1B1F1C` |
 | `--chat-selection` | `#26402F` |
 | `--chat-selection-foreground` | `#EAF3EC` |
 
@@ -302,21 +302,21 @@ BIEL VI 2.0 两版主题的完整 Token 与终端 ANSI 色值。官方品牌色�
 
 | 用途 | Token | 值 | 对比度 |
 |---|---|---|---|
-| 正文 | `--foreground` | `#E8EAE6` | 15.29 : 1 |
-| 次级文字 | `--muted-foreground` | `#8C8C90` | 5.53 : 1 |
-| 链接 | `--text-link` | `#6BE0A0` | 11.28 : 1 |
-| 主色（作文字） | `--primary` | `#00A251` | 5.54 : 1 |
-| 侧栏文字 | `--sidebar-foreground` | `#C9CCC7` | 11.41 : 1 |
+| 正文 | `--foreground` | `#D7D9D4` | 12.31 : 1 |
+| 次级文字 | `--muted-foreground` | `#8C8C90` | 5.23 : 1 |
+| 链接 | `--text-link` | `#5CCE90` | 8.91 : 1 |
+| 主色（作文字） | `--primary` | `#00A251` | 5.24 : 1 |
+| 侧栏文字 | `--sidebar-foreground` | `#C9CCC7` | 10.79 : 1 |
 | 主按钮文字 / 填充 | `--primary-foreground` on `--primary` | `#0B2417` | 4.92 : 1 |
 
 ### 终端 ANSI
 
 | Key | 色值 |
 |---|---|
-| `background` | `#121412` |
+| `background` | `#181A18` |
 | `foreground` | `#D7DAD5` |
 | `cursor` | `#44C069` |
-| `cursorAccent` | `#121412` |
+| `cursorAccent` | `#181A18` |
 | `selectionBackground` | `#26402F` |
 | `selectionForeground` | `#EAF3EC` |
 | `black` | `#3A3F3A` |

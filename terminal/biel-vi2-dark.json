@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "mode": "dark",
   "terminal": {
-    "background": "#121412",
+    "background": "#181A18",
     "foreground": "#D7DAD5",
     "cursor": "#44C069",
-    "cursorAccent": "#121412",
+    "cursorAccent": "#181A18",
     "selectionBackground": "#26402F",
     "selectionForeground": "#EAF3EC",
     "black": "#3A3F3A",
